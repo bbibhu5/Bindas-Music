@@ -1,0 +1,2 @@
+-keep class com.bindasb.music.model.** { *; }
+-dontwarn androidx.media3.**
